@@ -24,7 +24,7 @@ txt(612,64,"SENT ✓",34,(255,235,120),anchor="ra")
 lines=["asdfjkl; qwer","uiop[]\\ zxcv",";;;; pawpaw","lkjhgf 12345","meow !!!"]
 for i,s in enumerate(lines): txt(78,132+i*58,s,42,(20,70,110))
 rr([78,428,300,478],12,(255,210,60),INK,5)
-txt(189,440,"“great mtg. asdf”",24,INK,anchor="ma")
+txt(189,442,"great mtg. asdf",22,INK,anchor="ma")
 d.polygon([(300,548),(390,548),(430,640),(260,640)],fill=(18,22,34))
 # keyboard foreground (perspective-ish)
 d.polygon([(0,820),(W,760),(W,W),(0,W)],fill=(38,40,58),outline=INK)
@@ -35,7 +35,7 @@ for r,row in enumerate(keys):
         x=off+c*96; rr([x,y- (x//28),x+82,y+42-(x//28)],10,(235,238,245),INK,4)
         txt(x+41,y+4-(x//28),k,30,INK,anchor="ma")
 # ENTER key big red right
-rr([745,892,1010,982],14,(225,55,55),INK,7); txt(818,920,"ENTER",32,(255,255,255),anchor="ma")
+rr([745,892,1010,982],14,(225,55,55),INK,7); txt(805,922,"ENTER",28,(255,255,255),anchor="ma")
 rr([300,968,700,1012],12,(235,238,245),INK,4)
 # cat body sitting on keyboard
 ell([430,560,900,930],ORANGE,INK,9)  # body
